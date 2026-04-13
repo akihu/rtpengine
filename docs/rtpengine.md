@@ -349,24 +349,24 @@ at the command line. See the __\-\-config-file__ option below for details.
     (includes WebSocket), __control__ (messages related to control protocols,
     including SDP exchanges), __dtx__.
 
-- __\-\-log-facilty=daemon__\|__local0__\|...\|__local7__\|...
+- __\-\-log-facility=daemon__\|__local0__\|...\|__local7__\|...
 
-    The syslog facilty to use when sending log messages to the syslog daemon.
+    The syslog facility to use when sending log messages to the syslog daemon.
     Defaults to __daemon__.
 
-- __\-\-log-facilty-cdr=daemon__\|__local0__\|...\|__local7__\|...
+- __\-\-log-facility-cdr=daemon__\|__local0__\|...\|__local7__\|...
 
     Same as __\-\-log-facility__ with the difference that only CDRs are written
     to this log facility.
 
-- __\-\-log-facilty-rtcp=daemon__\|__local0__\|...\|__local7__\|...
+- __\-\-log-facility-rtcp=daemon__\|__local0__\|...\|__local7__\|...
 
     Same as __\-\-log-facility__ with the difference that only RTCP data is
     written to this log facility.
     Be careful with this parameter since there may be a lot of information
     written to it.
 
-- __\-\-log-facilty-dtmf=daemon__\|__local0__\|...\|__local7__\|...
+- __\-\-log-facility-dtmf=daemon__\|__local0__\|...\|__local7__\|...
 
     Same as __\-\-log-facility__ with the difference that only DTMF events are
     written to this log facility.
@@ -386,7 +386,7 @@ at the command line. See the __\-\-config-file__ option below for details.
 - __\-\-dtmf-log-dest=__*IP46*:*PORT*
 
     Configures a target address for logging detected DTMF event. Similar
-    to the feature enabled by __\-\-log-facilty-dtmf__, but instead of writing
+    to the feature enabled by __\-\-log-facility-dtmf__, but instead of writing
     detected DTMF events to syslog, this sends the JSON payload to the
     given address as UDP packets.
 
